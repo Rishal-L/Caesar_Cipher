@@ -1,28 +1,22 @@
-# Password_checker
-A Python-based cybersecurity tool that analyzes password strength using regular expressions (regex), providing a dynamic score and real-time security feedback.
+# Caesar Cipher
+"A Python implementation of the classic Caesar Cipher algorithm, allowing users to safely encrypt and decrypt text messages using a custom numerical shift key."
+# 🔑 Caesar Cipher Tool
 
-Password Strength Checker
+A lightweight Python application that implements the classic Caesar Cipher algorithm. This tool allows users to explore foundational cryptography concepts by encrypting and decrypting text messages using a custom numeric shift key.
 
-A lightweight, local Python tool designed to assess the strength of passwords based on standard security criteria. This project evaluates passwords dynamically and provides actionable cryptographic feedback to help users generate more robust credentials.
+## 🚀 Features
+* **Bi-directional Processing:** Easily switch between Encryption and Decryption modes.
+* **Smart Filtering:** Shifts uppercase and lowercase letters seamlessly while leaving spaces, numbers, and special characters completely untouched.
+* **Boundary Wrapping:** Utilizes modulo arithmetic ($26$) to ensure alphabet wrapping (e.g., 'z' wraps back to 'a').
+* **Local Processing:** Runs completely offline inside your terminal or IDE.
 
-🚀 Features
-Multi-Criteria Analysis: Checks input against five distinct security baselines (length, uppercase, lowercase, numbers, and special characters).
-Dynamic Scoring: Computes an immediate security score from $0$ to $5$.
-Actionable Feedback: Generates precise recommendations detailing exactly what character types are missing.
-Console-Based Interface: Runs seamlessly within any standard terminal or IDE like VS Code.
+## 🛠️ Installation & Usage
 
-📊 Evaluation Criteria
-The program tracks five specific criteria using Python's regular expressions (re) module:
+### Prerequisites
+Make sure you have [Python 3.x](https://www.python.org/) installed.
 
-Metric,              Requirement
-Length,              ≥8 characters
-Uppercase,           At least one character (A−Z)
-Lowercase,           At least one character (a−z)
-Numbers,             At least one digit (0−9)
-Special Characters,  At least one symbol (e.g., !, @, #, $, %)
-
-## 🛠️ How to Run
-1. Download `password_checker.py`.
-2. Open your terminal or VS Code terminal and run:
-```bash
-   python password_checker.py
+### Running the Application
+1. Download or clone this repository to your local machine.
+2. Open your console or VS Code terminal in the project folder and run:
+   ```bash
+   python caesar_cipher.py
